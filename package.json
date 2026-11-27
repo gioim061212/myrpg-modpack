@@ -1,7 +1,7 @@
 {
-  "name": "helioslauncher",
+  "name": "myrpg-launcher",
   "version": "2.2.1",
-  "productName": "Helios Launcher",
+  "productName": "MyRPG Launcher",
   "description": "Modded Minecraft Launcher",
   "author": "Daniel Scalzi (https://github.com/dscalzi/)",
   "license": "UNLICENSED",
@@ -48,5 +48,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dscalzi/HeliosLauncher.git"
+  },
+  "allowScripts": {
+    "electron@39.2.7": true,
+    "electron-winstaller@5.4.0": true
   }
 }

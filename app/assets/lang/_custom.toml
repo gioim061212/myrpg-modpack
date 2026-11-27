@@ -1,20 +1,20 @@
-# Custom Language File for Launcher Customizer
+# Custom Language File for MyRPG Launcher
 
 [ejs.app]
-title = "Helios Launcher"
+title = "MyRPG Launcher"
 
 [ejs.landing]
-mediaGitHubURL = "https://github.com/dscalzi/HeliosLauncher"
+mediaGitHubURL = "https://github.com/gioim061212/myrpg-modpack"
 mediaXURL = "#"
 mediaInstagramURL = "#"
 mediaYouTubeURL = "#"
-mediaDiscordURL = "https://discord.gg/zNWUXdt"
+mediaDiscordURL = "#"
 
 [ejs.settings]
-sourceGithubLink = "https://github.com/dscalZi/HeliosLauncher"
-supportLink = "https://github.com/dscalZi/HeliosLauncher/issues"
+sourceGithubLink = "https://github.com/gioim061212/myrpg-modpack"
+supportLink = "https://github.com/gioim061212/myrpg-modpack/issues"
 
 [ejs.welcome]
-welcomeHeader = "WELCOME TO WESTEROSCRAFT"
-welcomeDescription = "Our mission is to recreate the universe imagined by author George RR Martin in his fantasy series, A Song of Ice and Fire.  Through the collaborative effort of thousands of community members, we have sought to create Westeros as accurately and precisely as possible within Minecraft.  The world we are creating is yours to explore.  Journey from Dorne to Castle Black, and if you aren’t afraid, beyond the Wall itself, but best not delay.  As the words of House Stark ominously warn: Winter is Coming."
-welcomeDescCTA = "You are just a few clicks away from Westeros."
+welcomeHeader = "WELCOME TO MYRPG"
+welcomeDescription = "MyRPG 1.21.1 NeoForge 공식 전용 런처입니다. 모드팩과 업데이트가 자동으로 동기화됩니다."
+welcomeDescCTA = "로그인 후 플레이 버튼을 눌러 서버에 접속하세요."

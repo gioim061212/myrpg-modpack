@@ -1,0 +1,61 @@
+{
+    "version":  "7.0.111",
+    "rss":  "",
+    "discord":  {
+                    "clientId":  "",
+                    "smallImageText":  "",
+                    "smallImageKey":  ""
+                },
+    "servers":  [
+                    {
+                        "id":  "rpg--1.21.1",
+                        "name":  "rpg 서버",
+                        "description":  "rpg 서버 on Minecraft",
+                        "icon":  null,
+                        "version":  "7.0.111",
+                        "minecraftVersion":  "26.3",
+                        "discord":  {
+                                        "shortId":  "rpg-",
+                                        "largeImageKey":  "logo",
+                                        "largeImageText":  "rpg 서버"
+                                    },
+                        "javaOptions":  {
+                                            "supported":  "\u003e=25 \u003c26",
+                                            "suggestedMajor":  25,
+                                            "distribution":  "TEMURIN",
+                                            "ram":  {
+                                                        "recommended":  4096,
+                                                        "minimum":  2048
+                                                    }
+                                        },
+                        "modules":  [
+                                        {
+                                            "id":  "complementary-unbound:r5.10",
+                                            "name":  "Complementary Shaders - Unbound",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  567391,
+                                                             "MD5":  "ab987ef018ca5bb5cf096bd6d09a5e06",
+                                                             "url":  "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip",
+                                                             "path":  "shaderpacks/ComplementaryUnbound_r5.10.zip"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "myrpg:iris-properties:1.0.0",
+                                            "name":  "Iris Default Shader Config",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  73,
+                                                             "MD5":  "e1aba2f79716dfcaa5a676f0fd401d33",
+                                                             "url":  "https://github.com/gioim061212/myrpg-modpack/releases/latest/download/iris.properties",
+                                                             "path":  "config/iris.properties"
+                                                         }
+                                        }
+                                    ],
+                        "allowDropinMods":  false,
+                        "address":  "129.225.177.70:25565",
+                        "autoconnect":  true,
+                        "mainServer":  true
+                    }
+                ]
+}
