@@ -1,5 +1,5 @@
 {
-    "version":  "7.0.111",
+    "version":  "7.0.112",
     "rss":  "",
     "discord":  {
                     "clientId":  "",
@@ -12,7 +12,7 @@
                         "name":  "rpg 서버",
                         "description":  "rpg 서버 on Minecraft",
                         "icon":  null,
-                        "version":  "7.0.111",
+                        "version":  "7.0.112",
                         "minecraftVersion":  "26.3",
                         "discord":  {
                                         "shortId":  "rpg-",
